@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hexagon Quarantine</title>
+  <style>
+    body {
+      margin: 0;
+      background: white;
+    }
+
+    .pattern {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .tiles {
+      position: absolute;
+      right: 0;
+      bottom: 27px;
+      left: 0;
+      height: 0;
+      opacity: 0.25;
+      transform: rotate(var(--tilt));
+    }
+
+    .tile {
+      position: absolute;
+      width: 95px;
+      height: 109.7px;
+      clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    }
+  </style>
+  <script src="tiles.js" defer></script>
+</head>
+<body>
+  <div class="pattern" aria-hidden="true">
+    <div class="tiles"></div>
+  </div>
+</body>
+</html>
